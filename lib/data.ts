@@ -1,0 +1,75 @@
+export const doctors = [
+    {
+        id: 1,
+        name: "Dr. Anjali Sharma",
+        specialty: "Cardiologist",
+        location: "City Hospital, Indore",
+        experience: "12 years",
+        rating: 4.8,
+        reviews: 124,
+        fee: 500,
+        image: "/placeholder-doctor-1.jpg",
+        availableToday: true,
+    },
+    {
+        id: 2,
+        name: "Dr. Rajesh Verma",
+        specialty: "General Physician",
+        location: "Verma Clinic, Bhopal",
+        experience: "20 years",
+        rating: 4.9,
+        reviews: 450,
+        fee: 300,
+        image: "/placeholder-doctor-2.jpg",
+        availableToday: true,
+    },
+    {
+        id: 3,
+        name: "Dr. Priya Singh",
+        specialty: "Pediatrician",
+        location: "Child Care Center, Ujjain",
+        experience: "8 years",
+        rating: 4.7,
+        reviews: 89,
+        fee: 400,
+        image: "/placeholder-doctor-3.jpg",
+        availableToday: false,
+    },
+    {
+        id: 4,
+        name: "Dr. Amit Patel",
+        specialty: "Dermatologist",
+        location: "Skin Glow Clinic, Ratlam",
+        experience: "15 years",
+        rating: 4.6,
+        reviews: 210,
+        fee: 600,
+        image: "/placeholder-doctor-4.jpg",
+        availableToday: true,
+    },
+    {
+        id: 5,
+        name: "Dr. Neha Gupta",
+        specialty: "Gynecologist",
+        location: "Women's Wellness, Indore",
+        experience: "10 years",
+        rating: 4.9,
+        reviews: 320,
+        fee: 500,
+        image: "/placeholder-doctor-5.jpg",
+        availableToday: false,
+    },
+];
+
+export function getSlotsForDoctor(doctorId: number, date: Date) {
+    // Deterministic mock slots based on doctor ID and date
+    const slots = [
+        { time: "10:00 AM", period: "Morning" },
+        { time: "10:30 AM", period: "Morning" },
+        { time: "11:00 AM", period: "Morning" },
+        { time: "05:00 PM", period: "Evening" },
+        { time: "05:30 PM", period: "Evening" },
+        { time: "06:00 PM", period: "Evening" },
+    ];
+    return slots;
+}
